@@ -130,7 +130,7 @@ function App() {
       {/* Title */}
       <div className="flex items-center justify-center">
         <div className="font-bold text-3xl py-4">
-          Todo List
+          Todo Lists
         </div>
       </div>
 
